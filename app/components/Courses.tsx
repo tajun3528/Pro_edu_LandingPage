@@ -9,9 +9,9 @@ const courses = [
   { image: "/courses/ui-ux.png", title: "Fundamentals of UI/UX Design", description: desc, price: "$99" },
   { image: "/courses/javascript.png", title: "JavaScript Basic to Advanced", description: desc, price: "$99" },
   { image: "/courses/fullstack.png", title: "Fullstack Web Development", description: desc, price: "$99" },
-  { image: "/courses/digital-marketing.png", title: "Digital Marketing", description: desc, price: "$99" },
+  { image: "/courses/marketing.png", title: "Digital Marketing", description: desc, price: "$99" },
   { image: "/courses/photography.png", title: "Photography Basic Rules", description: desc, price: "$99" },
-  { image: "/courses/motion-graphics.png", title: "Motion Graphics", description: desc, price: "$99" },
+  { image: "/courses/graphics.png", title: "Motion Graphics", description: desc, price: "$99" },
 ];
 
 export default function Courses() {
