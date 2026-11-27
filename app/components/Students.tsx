@@ -3,10 +3,10 @@ import SectionHeader from "./SectionHeader";
 import StudentCard from "./StudentCard";
 
 const students = [
-  { photo: "/students/s1.jpg", name: "Daniel Wheeler", role: "Web Designer" },
-  { photo: "/students/s2.jpg", name: "Jennifer Smith", role: "UI Designer" },
-  { photo: "/students/s3.jpg", name: "Roman Newton", role: "Developer" },
-  { photo: "/students/s4.jpg", name: "Zoey Sims", role: "Marketer" },
+  { photo: "/students/s1.png", name: "Daniel Wheeler", role: "Web Designer" },
+  { photo: "/students/s2.png", name: "Jennifer Smith", role: "UI Designer" },
+  { photo: "/students/s3.png", name: "Roman Newton", role: "Developer" },
+  { photo: "/students/s4.png", name: "Zoey Sims", role: "Marketer" },
 ];
 
 export default function Students() {
